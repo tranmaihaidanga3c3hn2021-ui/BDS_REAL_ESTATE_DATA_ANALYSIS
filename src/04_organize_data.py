@@ -18,7 +18,7 @@ def project_area(value):
     """Chỉ đổi diện tích khi chuỗi có đúng một số và đơn vị rõ ràng."""
     if pd.isna(value):
         return np.nan
-    value = str(value).strip().lstrip(': ').replace('\xa0',' ')s
+    value = str(value).strip().lstrip(': ').replace('\xa0',' ')
     m = re.fullmatch(r'([0-9]+(?:[.,][0-9]+)*)\s*(m2|m²|ha)',value,flags=re.I)
     if not m:
         return np.nan
