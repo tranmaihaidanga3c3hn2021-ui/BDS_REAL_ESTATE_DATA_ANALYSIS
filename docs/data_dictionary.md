@@ -18,7 +18,7 @@ Bảng dữ liệu kết hợp hai nguồn có cùng tên cột nhưng đối t�
 | url | Chuỗi | | Đường dẫn nguồn để đối chiếu |
 | source | Phân loại | | cafeland.vn hoặc nhatot.com |
 
-Dữ liệu thô Nhà Tốt còn giữ ward, floors, price_text, list_time và price_vnd. Dữ liệu thô CafeLand giữ văn bản diện tích, tiến độ, tiện ích, pháp lý và URL. Không tự suy ra ngày đăng chính xác từ các chuỗi thời gian tương đối. Bảng `BAI_2/tables/data_quality.csv` cho biết số và tỷ lệ thiếu theo từng nguồn. `cafeland_review.csv` lưu nội dung phục vụ xác minh giá và diện tích. Bài 3 lưu bản EDA và bản đầu vào mô hình riêng; Bài 4 học các phép điền thiếu và chuẩn hóa từ tập huấn luyện.
+Dữ liệu thô Nhà Tốt còn giữ ward, floors, price_text, list_time và price_vnd. Dữ liệu thô CafeLand giữ văn bản diện tích, tiến độ, tiện ích, pháp lý và URL. Không tự suy ra ngày đăng chính xác từ các chuỗi thời gian tương đối. Bảng `02_DATA_COLLECTION/tables/data_quality.csv` cho biết số và tỷ lệ thiếu theo từng nguồn. `cafeland_review.csv` lưu nội dung phục vụ xác minh giá và diện tích. Bài 3 lưu bản EDA và bản đầu vào mô hình riêng; Bài 4 học các phép điền thiếu và chuẩn hóa từ tập huấn luyện.
 
 ## Các cột bổ sung trong Bài 3
 

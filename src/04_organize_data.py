@@ -8,7 +8,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / 'data' / 'raw'
 OUT = ROOT / 'data' / 'processed'
-TABLES = ROOT / 'BAI_2' / 'tables'
+TABLES = ROOT / '02_DATA_COLLECTION' / 'tables'
 COLS = ['listing_id','title','property_type','district','region','area_m2','bedrooms','toilets','legal_status','price_billion','price_per_m2_million','url','source']
 
 def clean_text(s):
@@ -18,7 +18,7 @@ def project_area(value):
     """Chỉ đổi diện tích khi chuỗi có đúng một số và đơn vị rõ ràng."""
     if pd.isna(value):
         return np.nan
-    value = str(value).strip().lstrip(': ').replace('\xa0',' ')
+    value = str(value).strip().lstrip(': ').replace('\xa0',' ')s
     m = re.fullmatch(r'([0-9]+(?:[.,][0-9]+)*)\s*(m2|m²|ha)',value,flags=re.I)
     if not m:
         return np.nan
