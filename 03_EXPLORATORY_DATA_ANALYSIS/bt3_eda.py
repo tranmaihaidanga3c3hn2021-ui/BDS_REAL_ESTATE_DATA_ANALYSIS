@@ -226,13 +226,13 @@ luu_bieu_do("Ma trận tương quan Spearman", "", "", "06_tuong_quan.png")
 # Biểu đồ 7: số tin theo quận
 so_tin_quan = du_lieu_sach["district"].value_counts()
 plt.figure(figsize=(10, 8))
-sns.barplot(x=so_tin_quan.values, y=so_tin_quan.index)
+sns.barplot(x=so_tin_quan.values, y=so_tin_quan.index, color="steelblue")
 luu_bieu_do("Số tin theo quận/huyện", "Số tin", "", "07_so_tin_theo_quan.png")
 
 # Biểu đồ 8: số tin theo loại hình
 so_tin_loai = du_lieu_sach["property_type"].value_counts()
 plt.figure(figsize=(9, 4))
-sns.barplot(x=so_tin_loai.values, y=so_tin_loai.index)
+sns.barplot(x=so_tin_loai.values, y=so_tin_loai.index, color="steelblue")
 luu_bieu_do("Số tin theo loại hình", "Số tin", "", "08_so_tin_theo_loai.png")
 
 # Biểu đồ 9: so sánh quy mô diện tích hai nguồn
