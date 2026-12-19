@@ -186,11 +186,11 @@ def luu_bieu_do(tieu_de, nhan_x, nhan_y, ten_file):
 
 # Biểu đồ 1, 2: phân bố giá và diện tích (trục log vì lệch phải)
 plt.figure(figsize=(9, 5))
-sns.histplot(du_lieu_sach["price_billion"], log_scale=True, kde=True)
+sns.histplot(du_lieu_sach["price_billion"], log_scale=True, kde=True, color="steelblue")
 luu_bieu_do("Phân bố giá", "Giá (tỷ đồng, thang log)", "Số tin", "01_phan_bo_gia.png")
 
 plt.figure(figsize=(9, 5))
-sns.histplot(du_lieu_sach["area_m2"], log_scale=True, kde=True)
+sns.histplot(du_lieu_sach["area_m2"], log_scale=True, kde=True, color="steelblue")
 luu_bieu_do("Phân bố diện tích", "Diện tích (m², thang log)", "Số tin", "02_phan_bo_dien_tich.png")
 
 # Biểu đồ 3: giá/m2 theo quận
