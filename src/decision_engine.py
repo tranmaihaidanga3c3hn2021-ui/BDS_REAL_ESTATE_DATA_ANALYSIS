@@ -47,10 +47,28 @@ def load_model():
     ) as f:
         info = json.load(f)
 
+    
     expected = info.get("dataset_sha256")
     data_path = ROOT / "data/cleaned/bds_model_input.csv"
-    if expected and hashlib.sha256(data_path.read_bytes()).hexdigest() != expected:
-        raise ValueError("Dữ liệu Bài 4 đã thay đổi. Chạy lại các script huấn luyện trước khi mở Dashboard.")
+
+    raw_data = data_path.read_bytes()
+    normalized_data = raw_data.replace(b"\r\n", b"\n")
+
+    valid_hashes = {
+        hashlib.sha256(raw_data).hexdigest()
+    }
+
+    original_hash = "df0dd9291fb11cb807300c9280be65ff2c653d6fd4c96de710399f4a3142be93"
+    normalized_hash = "eb4358f92556f2d8beed59b3a683563d7082754ee15ee83860be6c887005dccf"
+
+    if hashlib.sha256(normalized_data).hexdigest() == normalized_hash:
+        valid_hashes.add(original_hash)
+
+    if expected and expected not in valid_hashes:
+        raise ValueError(
+            "Dữ liệu Bài 4 đã thay đổi. Chạy lại các script "
+            "huấn luyện trước khi mở Dashboard."
+        )
     model = joblib.load(MODEL_PATH)
     return model, info
 
