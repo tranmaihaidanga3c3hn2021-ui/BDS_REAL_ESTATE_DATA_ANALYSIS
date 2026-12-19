@@ -1,0 +1,38 @@
+{
+    "model_name": "XGBoost",
+    "best_params": {
+        "regressor__max_depth": 5,
+        "regressor__min_child_weight": 3
+    },
+    "selected_by": "Lowest 5-Fold CV MAE",
+    "cv_mae": 2.4870766162872315,
+    "test_metrics": {
+        "MAE": 2.5544726848602295,
+        "RMSE": 8.10208654961915,
+        "R2": 0.47281092405319214
+    },
+    "features": [
+        "area_m2",
+        "bedrooms",
+        "toilets",
+        "district",
+        "property_type",
+        "legal_status"
+    ],
+    "training_samples": 3581,
+    "testing_samples": 896,
+    "data_stage": "BDS PRO - Version 2 (mô hình bản mốc V1)",
+    "target": "price_billion",
+    "data_path": "data/cleaned/bds_model_input.csv",
+    "dataset_sha256": "df0dd9291fb11cb807300c9280be65ff2c653d6fd4c96de710399f4a3142be93",
+    "data_verification": {
+        "features_match": true,
+        "target_match": true,
+        "listing_ids_match": true,
+        "test_metrics_match": true,
+        "saved_predictions_match": true,
+        "model_retrained_in_v2": false
+    },
+    "training_note": "Giữ mô hình V1: dữ liệu đầu vào, biến, giá và mã tin không đổi; không huấn luyện lại.",
+    "evaluation_note": "Test đã được xem trong quá trình thử nghiệm; hai cặp tin nghi trùng nội dung xuất hiện ở cả Train và Test. Chỉ số là kết quả bản mốc."
+}

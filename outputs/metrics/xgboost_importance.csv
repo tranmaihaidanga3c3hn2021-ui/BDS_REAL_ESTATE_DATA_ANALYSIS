@@ -1,0 +1,39 @@
+Feature,Importance
+categorical__district_Thành phố Thủ Đức,0.11918378
+categorical__district_Huyện Củ Chi,0.10105458
+categorical__property_type_Đất,0.05916469
+categorical__district_Quận 3,0.057630047
+categorical__district_Quận 10,0.05313145
+numerical__area_m2,0.041632824
+"categorical__property_type_Văn phòng, Mặt bằng kinh doanh",0.038784526
+categorical__district_Huyện Hóc Môn,0.037928697
+categorical__district_Huyện Cần Giờ,0.03699228
+categorical__property_type_Nhà ở,0.029343648
+categorical__district_Quận Tân Bình,0.028495802
+numerical__bedrooms,0.028483145
+categorical__district_Quận 5,0.026904985
+categorical__district_Huyện Bình Chánh,0.025243048
+categorical__district_Quận Bình Tân,0.02240024
+categorical__district_Quận Gò Vấp,0.022343881
+categorical__legal_status_1,0.02138529
+categorical__district_Quận 12,0.020563746
+categorical__district_Quận 1,0.020198219
+categorical__legal_status_Unknown,0.01975706
+categorical__district_Quận Bình Thạnh,0.018862603
+categorical__district_Quận 7,0.017611247
+categorical__district_Quận 8,0.016818903
+categorical__legal_status_3,0.01605144
+categorical__district_Huyện Nhà Bè,0.015896419
+numerical__missingindicator_toilets,0.015725603
+numerical__toilets,0.015437371
+categorical__district_Quận Tân Phú,0.0112799
+categorical__district_Quận 4,0.010297856
+numerical__missingindicator_bedrooms,0.009312499
+categorical__district_Quận Phú Nhuận,0.009283912
+categorical__legal_status_5,0.007886903
+categorical__property_type_Căn hộ/Chung cư,0.0077976496
+categorical__district_Quận 11,0.0046290196
+categorical__legal_status_6,0.0045476994
+categorical__district_Quận 6,0.0035553842
+categorical__legal_status_2,0.0032630125
+categorical__legal_status_4,0.0011206483

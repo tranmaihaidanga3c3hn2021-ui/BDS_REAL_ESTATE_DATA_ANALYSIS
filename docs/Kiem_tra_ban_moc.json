@@ -1,0 +1,27 @@
+{
+  "version": "V2",
+  "raw_rows": 6023,
+  "eda_nhatot_rows": 4401,
+  "eda_total_rows": 5947,
+  "model_input_rows": 4477,
+  "train_rows": 3581,
+  "test_rows": 896,
+  "features_target_ids_match": true,
+  "model_input_sha256": "df0dd9291fb11cb807300c9280be65ff2c653d6fd4c96de710399f4a3142be93",
+  "saved_predictions_ids_target_metrics_match": true,
+  "model_test_metrics_from_saved_predictions": {
+    "MAE": 2.5544728186049106,
+    "RMSE": 8.102086468440323,
+    "R2": 0.47281097272891937
+  },
+  "previous_model_preserved": true,
+  "eda_script_executed": true,
+  "interactive_html_input_matches_member_file": true,
+  "limitations": "Chưa chạy trực tiếp XGBoost/Streamlit/Jupyter kernel ở môi trường kiểm tra do thiếu thư viện; Parquet EDA sẽ tạo khi có pyarrow.",
+  "possible_duplicate_pairs_crossing_train_test": 2,
+  "eda_notebook_code_cells_executed_without_jupyter_kernel": true,
+  "split_and_preprocessing_executed": true,
+  "transformed_features": 38,
+  "python_syntax_checks_passed": true,
+  "dashboard_input_schema_check_passed": true
+}

@@ -1,0 +1,39 @@
+Feature,Importance
+numerical__area_m2,0.508802799951371
+numerical__bedrooms,0.12503062482988372
+categorical__district_Huyện Củ Chi,0.0923617863951864
+categorical__district_Thành phố Thủ Đức,0.04304762942701741
+numerical__toilets,0.023792787209652933
+categorical__district_Quận 3,0.02318332677023702
+categorical__district_Quận 10,0.02024186616992181
+categorical__district_Huyện Hóc Môn,0.017693844670633913
+categorical__property_type_Đất,0.015115640445191442
+categorical__district_Quận Tân Bình,0.012870500723065708
+categorical__legal_status_Unknown,0.010591320022003529
+"categorical__property_type_Văn phòng, Mặt bằng kinh doanh",0.010387264089923735
+categorical__district_Quận 1,0.01019678569084943
+categorical__district_Quận Bình Thạnh,0.008474473515983334
+categorical__district_Quận 12,0.007953318221113545
+numerical__missingindicator_toilets,0.006789043293435999
+categorical__district_Quận 5,0.006425307569285472
+categorical__district_Huyện Bình Chánh,0.006098399239438459
+categorical__legal_status_1,0.005942157374525891
+categorical__property_type_Nhà ở,0.0058685603639560486
+categorical__district_Huyện Cần Giờ,0.0055839890279392
+categorical__district_Quận Bình Tân,0.005129009917114874
+categorical__district_Quận 7,0.00509807190386125
+categorical__district_Quận Gò Vấp,0.003562097965619064
+categorical__district_Quận Tân Phú,0.0028940668755057255
+categorical__district_Quận 8,0.002504288087896699
+categorical__legal_status_5,0.002382969622640723
+categorical__district_Huyện Nhà Bè,0.0021169102057224934
+categorical__district_Quận 4,0.002100814123619289
+numerical__missingindicator_bedrooms,0.0017109598020663554
+categorical__district_Quận Phú Nhuận,0.001604753635862168
+categorical__property_type_Căn hộ/Chung cư,0.0015747260438139592
+categorical__legal_status_6,0.0010309125304581162
+categorical__district_Quận 11,0.0008119493493087641
+categorical__district_Quận 6,0.000682141684004196
+categorical__legal_status_2,0.0003372533567194525
+categorical__legal_status_4,7.649895170886762e-06
+categorical__legal_status_3,0.0
